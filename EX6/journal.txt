@@ -1,0 +1,30 @@
+// IDOMA REINHARD
+//CIS/SWE/24/008
+
+For the order-dependency exercise, the dependency chain is:
+
+- Subtotal depends on price and quantity.
+- Tax depends on subtotal and the tax rate.
+- Total depends on subtotal, tax, and discount.
+- Printing the result depends on total having been computed.
+
+Price, quantity, discount, and the tax-rate constant are independent inputs.
+I extracted `computeSubtotal`, `computeTax`, and `computeTotal` so each
+calculation names its inputs. In the calling code, each result is declared
+where it is first computed and is `final`.
+
+Java can catch some reorderings in the original: using `tax` or `total` before
+either has been assigned violates definite assignment. But it cannot check the
+meaning of the values. For example, moving the tax calculation above the
+assignment to `subtotal` still compiles because `subtotal` was initialized to
+zero; it calculates tax from zero and produces an incorrect result. The
+compiler has no rule that says tax must use the subtotal calculated from price
+and quantity.
+
+In the revised code, each result is declared at its computation and passed
+explicitly to the next helper. Moving a calculation or print before the
+declaration of a value it needs makes that name out of scope, so compilation
+fails. `final` also prevents a computed result from being reassigned. This
+makes the ordering dependencies visible and catches these reordering mistakes,
+though the compiler still cannot verify that the formula or tax rate is
+business-correct.
