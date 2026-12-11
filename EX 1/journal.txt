@@ -1,0 +1,14 @@
+// IDOMA REINHARD
+//CIS/SWE/24/008
+
+Money is stored as a long number of the smallest currency units (cents or kobo), not as a double. Binary floating-point cannot represent many decimal fractions exactly, so repeated calculations can introduce rounding errors (for example, an amount intended to be 0.1 may be stored as a nearby value). Integer minor units keep ordinary money amounts exact. Arithmetic uses checked operations so overflow is reported instead of silently wrapping.
+
+For 100,000 appends, the String += loop repeatedly creates a new String because String is immutable, copying the content accumulated so far. StringBuilder.append modifies a reusable buffer, so it avoids most of that repeated allocation and copying and is usually much faster. The benchmark records elapsed nanoseconds with System.nanoTime(); exact times vary with JVM warmup, garbage collection, and system load.
+
+The e-mail regex is only an approximation: the complete e-mail address rules are extensive, and a simple pattern will reject some valid forms and may accept some invalid ones. It also cannot confirm that the address or domain exists or that the mailbox can receive mail. Use a confirmation message when actual address ownership matters.
+
+De Morgan's laws say that "not (A or B)" means both A and B are false, so it is the same as "not A and not B." They also say that "not (A and B)" means at least one of A or B is false, so it is the same as "not A or not B."
+
+In the table-driven version, changing a value is easier because I can edit the matching map entry or threshold instead of rewriting branching logic. The same applies when adding another day, grade cutoff, or command.
+
+In the original pricing code, subtotal was initialized to zero and the other variables were declared before being assigned. If the tax calculation is moved before the real subtotal calculation, Java still allows it to use the initialized zero, so the program compiles but computes the wrong result. The compiler checks that variables are declared and definitely assigned, but it cannot infer the business rule that tax depends on the calculated subtotal. In the revised code, final local values are declared at the point they are computed, and each helper call takes its prerequisites as arguments: tax takes subtotal, and total takes subtotal, tax, and discount. Moving a dependent declaration before its prerequisite then fails because the prerequisite is not yet in scope; final also prevents reassignment. This makes the dependency order visible and catches that kind of reordering, but it does not prove that the calculation itself is logically correct.
