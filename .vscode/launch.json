@@ -1,0 +1,154 @@
+2{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "ArrayMatrixTasksTest",
+            "request": "launch",
+            "mainClass": "ArrayMatrixTasksTest",
+            "projectName": "SEN 202_9381e118"
+        },
+        {
+            "type": "java",
+            "name": "CaesarCipherTest",
+            "request": "launch",
+            "mainClass": "CaesarCipherTest",
+            "projectName": "SEN 202_9381e118"
+        },
+        {
+            "type": "java",
+            "name": "DeMorganTruthTable",
+            "request": "launch",
+            "mainClass": "DeMorganTruthTable",
+            "projectName": "SEN 202_9381e118"
+        },
+        {
+            "type": "java",
+            "name": "EntryRulesTest",
+            "request": "launch",
+            "mainClass": "EntryRulesTest",
+            "projectName": "SEN 202_9381e118"
+        },
+        {
+            "type": "java",
+            "name": "Gradebook",
+            "request": "launch",
+            "mainClass": "Gradebook",
+            "projectName": "SEN 202_9381e118"
+        },
+        {
+            "type": "java",
+            "name": "GradebookTest",
+            "request": "launch",
+            "mainClass": "GradebookTest",
+            "projectName": "SEN 202_9381e118"
+        },
+        {
+            "type": "java",
+            "name": "IntegerDivisionTest",
+            "request": "launch",
+            "mainClass": "IntegerDivisionTest",
+            "projectName": "SEN 202_9381e118"
+        },
+        {
+            "type": "java",
+            "name": "LoanEligibilityTest",
+            "request": "launch",
+            "mainClass": "LoanEligibilityTest",
+            "projectName": "SEN 202_9381e118"
+        },
+        {
+            "type": "java",
+            "name": "Monolith",
+            "request": "launch",
+            "mainClass": "Monolith",
+            "projectName": "SEN 202_9381e118"
+        },
+        {
+            "type": "java",
+            "name": "OrderDependencies",
+            "request": "launch",
+            "mainClass": "OrderDependencies",
+            "projectName": "SEN 202_9381e118"
+        },
+        {
+            "type": "java",
+            "name": "PricingTest",
+            "request": "launch",
+            "mainClass": "PricingTest",
+            "projectName": "SEN 202_9381e118"
+        },
+        {
+            "type": "java",
+            "name": "RegexWarmupTest",
+            "request": "launch",
+            "mainClass": "RegexWarmupTest",
+            "projectName": "SEN 202_9381e118"
+        },
+        {
+            "type": "java",
+            "name": "StatsTest",
+            "request": "launch",
+            "mainClass": "StatsTest",
+            "projectName": "SEN 202_9381e118"
+        },
+        {
+            "type": "java",
+            "name": "StringAppendTiming",
+            "request": "launch",
+            "mainClass": "StringAppendTiming",
+            "projectName": "SEN 202_9381e118"
+        },
+        {
+            "type": "java",
+            "name": "StringProblemsTest",
+            "request": "launch",
+            "mainClass": "StringProblemsTest",
+            "projectName": "SEN 202_9381e118"
+        },
+        {
+            "type": "java",
+            "name": "StudentLeaderboard",
+            "request": "launch",
+            "mainClass": "StudentLeaderboard",
+            "projectName": "SEN 202_9381e118"
+        },
+        {
+            "type": "java",
+            "name": "TableDrivenExamples",
+            "request": "launch",
+            "mainClass": "TableDrivenExamples",
+            "projectName": "SEN 202_9381e118"
+        },
+        {
+            "type": "java",
+            "name": "TableDrivenExamplesTest",
+            "request": "launch",
+            "mainClass": "TableDrivenExamplesTest",
+            "projectName": "SEN 202_9381e118"
+        },
+        {
+            "type": "java",
+            "name": "WordFrequencyCounter",
+            "request": "launch",
+            "mainClass": "WordFrequencyCounter",
+            "projectName": "SEN 202_9381e118"
+        },
+        {
+            "type": "java",
+            "name": "WordFrequencyCounterTest",
+            "request": "launch",
+            "mainClass": "WordFrequencyCounterTest",
+            "projectName": "SEN 202_9381e118"
+        }
+    ]
+}
